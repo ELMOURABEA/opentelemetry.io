@@ -161,7 +161,7 @@
   },
   "optionalDependencies": {
     "netlify-cli": "^23.9.1",
-    "npm-check-updates": "^19.0.0"
+    "npm-check-updates": "^23.1.1"
   },
   "enginesComment": "Ensure that engines.node value stays consistent with the project's .nvmrc",
   "engines": {
